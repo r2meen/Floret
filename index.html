@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Floret</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=DM+Sans:wght@400;500&family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div id="hud" style="display:none">
+ <div class="pnl" id="top"><span id="co"></span><span id="ck"></span><span id="dx"></span></div>
+ <div class="pnl" id="hint"></div><div id="hb"></div>
+ <div id="btn"><button data-a="E">&#127793;</button><button data-a="R">&#128167;</button><button data-a="B">&#128722;</button><button data-a="M">&#9776;</button></div>
+ <div id="dp"><i></i><button data-k="f">&#9650;</button><i></i><button data-k="l">&#9664;</button><button data-k="b">&#9660;</button><button data-k="r">&#9654;</button></div>
+</div>
+<div id="ov"><div class="pnl" id="pop"></div></div><div id="toast"></div>
+<div id="menu"><div class="sun"></div><div class="cl" style="top:14%;left:-150px;animation-duration:26s"></div><div class="cl" style="top:27%;left:-320px;animation-duration:40s"></div><div class="hills"></div><div class="road"></div>
+ <div style="position:relative;display:grid;gap:14px;justify-items:center"><div class="sub">a garden to grow &amp; learn in</div><div class="logo">FLORET</div><div class="fl">&#127799; &#127804; &#127800; &#127803; &#127801;</div>
+ <div id="mo"><button class="opt on" data-m="p">PLAY</button><button class="opt" data-m="x">EXIT</button></div><div class="sub" style="font-size:8px">&#8593;&#8595; + ENTER</div></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data.js"></script>
+<script src="game.js"></script>
+<script src="extras.js"></script>
+</body></html>
